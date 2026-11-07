@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <title>{% block title %}The Coding Chef{% endblock %}</title>
 </head>
+
 <body>
 
     <div class="webname">
-        <h1><center>THE CODING CHEF</center></h1>
+        <h1>
+            <center>THE CODING CHEF</center>
+        </h1>
     </div>
 
     <nav class="navbar">
@@ -18,19 +21,20 @@
                 <li><a href="/">HOME</a></li>
                 <li><a href="aboutus">ABOUT US</a></li>
                 <li><a href="contactus">POST YOUR RECIPE</a></li>
-            </div>
+            </div>          
         </ul>
     </nav>
 
-{% block content %}
-{% endblock %}
+    {% block content %}
+    {% endblock %}
 
-{% block scripts %}
+    {% block scripts %}
     <script src="{{ url_for('static', filename='js/jscript.js') }}"></script>
-{% endblock %}
+    {% endblock %}
 
-<footer class="footer">
-    <p>© 2026 The Coding Chef | Made with ❤️ and lots of recipes</p>
-</footer>
+    <footer class="footer">
+        <p>© 2026 The Coding Chef | Made with ❤️ and lots of recipes</p>
+    </footer>
 </body>
+
 </html>
